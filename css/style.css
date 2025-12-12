@@ -1,0 +1,588 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: none;
+}
+
+
+/* variables for commonly used properties */
+:root {
+    --raleway:"Raleway", sans-serif;
+    --poppins:"Poppins", sans-serif;
+    --white:rgb(255, 255, 255);
+    --black:rgb(0, 0, 0);
+    --orange:#DA722C;
+    --blueBlack:#023047;
+    --blueish:#6F7DFB;
+    --linear:linear-gradient(to bottom, #6F7DFB 0% ,#3B448F 100%);
+    --borderRadius25:25px;
+    --blackShadow:1px 1px 20px rgba(0, 0, 0, 0.384);
+    --heightForDesktopButtons:59px;
+    --heightForOtherScreenButtons:48px;
+}
+
+/* some common button properties */
+.commonButtonProperties{
+    background-color: var(--orange);
+    height: var(--heightForDesktopButtons);
+    border: none;
+    border-radius: 25px;
+    font-family: var(--poppins);
+    font-size: large;
+    color:var(--white);
+    font-weight: 700;
+}
+
+/* common class for display flex, whenever needed */
+.flexContainer{
+    display: flex;
+}
+
+
+/*First page's styling starts here*/
+header{
+    background: linear-gradient(to bottom, #6F7DFB, #26308C);
+    width: 100%;
+    margin-right: -50px;
+}
+
+.firstPage{
+    min-height: 450px;
+    flex-direction: column;
+    justify-content: space-between;
+    gap:70px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+
+.logoAndNavbar{
+    justify-content: space-between;
+    background: none;
+    color: var(--white);
+    padding: 30px 13vw 0 10px;
+}
+
+.logo{
+    font-family: var(--raleway);
+    font-weight: 800;
+    font-size: 2.3rem;
+}
+
+.navlinks{
+font-family: var(--poppins);
+font-weight: 600;
+list-style-type: none;
+gap: 50px;
+padding-top:10px;
+width: fit-content;
+}
+
+.navlinks li a{
+    text-decoration: none;
+    color: var(--white);
+}
+
+
+.description{
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+
+.textDescription{
+    color: var(--white);
+    padding-top: 75px;
+}
+
+.textDescription h1{
+    font-family: var(--raleway);
+    font-weight: 900;
+    font-size: 3rem;
+}
+
+.textDescription p{
+    margin-top: 15px;
+    margin-bottom: 25px;
+    font-family: var(--poppins);
+    line-height: 1.5;
+}
+
+.textDescription .enrolNow{
+    width:183px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:5px;
+}
+
+
+.acheivementsCommonProperties{
+    background-color:var(--white);
+    color:var(--blueBlack);
+    border-radius: 25px;
+    text-align: center;
+    padding-top: 5px;
+    font-family: var(--poppins);
+    line-height: 1.3;
+    position: relative;
+    transform-style: preserve-3d;
+}
+
+.acheivementsAndGirlImage{
+    padding-right:6rem;
+    align-self: flex-end;
+}
+
+.acheivements{
+    display: inline-block;
+}
+
+.studentsCount{
+    width: 206px;
+    height: 90px;
+    margin: 6.2rem 0 0 3rem;
+    transform: translateX(1.6rem);
+
+}
+
+.studentsCount > div:nth-child(1), .starsRating > div:nth-child(1) span{
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+
+.starsRating{
+    width: 188px;
+    height: 98px;
+    margin: 9.5rem 3.1rem 0 0;
+    transform: translateX(1.6rem);
+}
+
+
+.star{
+    transform:scale(0.9) translate(2px,10px);
+}
+
+.studentsCount > div:nth-child(2), .starsRating > div:nth-child(2){
+    font-size: 1.13rem;
+}
+
+
+.studentsCount::before, .starsRating::before{
+    content: "";
+    height: 100%;
+    width: 100%;
+    border-radius: inherit;
+    position: absolute;
+    top:10px;
+    left:10px;
+    background:var(--linear);
+    transform: translateZ(-1px);
+}
+
+.girlShowsThumb{
+    display: block;
+    height: 582px;
+    width: 446px;
+    transform: scale(0.9) translateY(2.1rem);
+    align-self: flex-end;
+}
+
+/*First page's styling completes here*/
+
+
+/*Second page's styling starts here*/
+
+
+main{
+    background-color: var(--white);
+}
+
+.secondPage{
+    flex-wrap: wrap;
+    justify-content: center;
+    gap:15%;
+    padding:7% 5% 7% 5%;
+}
+
+.cardStick{
+    width: 28px;
+    height: 546px;
+    background-color: var(--blueBlack);
+    border-radius:var(--borderRadius25);
+    position: relative;
+    left:20%;
+}
+
+/* Some common styles for both review cards*/
+
+.reviewCards{
+    width: 350px;
+}
+.upperCard, .lowerCard{
+    width: 442px;
+    font-family: var(--raleway);
+    border-radius:var(--borderRadius25);
+    background-color: var(--white);
+    position: absolute;
+    box-shadow:var(--blackShadow );
+}
+
+
+.reviewTextOfUpperCard{
+    background-color: var(--blueish);
+    height: 102px;
+    padding: 20px;
+}
+
+.reviewTextOfUpperCard, .reviewTextOfLowerCard{
+    color: var(--white);
+    font-size: 1.2rem;
+    font-weight: 600;
+    border-radius: var(--borderRadius25);
+}
+
+.reviewerNameOfUpperCard, .reviewerNameOfLowerCard{
+    width: fit-content;
+    transform: translate(50px,25px);
+    font-weight: 800;
+    font-size: 1.5rem;
+}
+
+
+.reviewerDesignationOfUpperCard, .reviewerDesignationOfLowerCard{
+    width: fit-content;
+    transform: translate(50px,30px);
+    font-weight: 500;
+    font-size: 1.1rem;
+}
+
+.reviewerImageOfUpperCard, .reviewerImageOfLowerCard{
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 15px;
+    right:30px;
+    background-image: url("/assets/reviewer1.png");
+}
+
+/* Remaining Styles of upper review card start here*/
+.upperCard{
+    height: 222px;
+    top: 5%;
+    left:-250%;
+}
+
+/* Styling ends here of upper review card */
+
+
+/* Remaining Styles of lower review card start here*/
+
+.lowerCard{
+     height: 195px;
+     bottom: 10%;
+     left:-150%;
+}
+
+.reviewTextOfLowerCard{
+    background-color: var(--orange);
+    height: 75px;
+    padding: 25px;
+}
+
+
+.reviewerImageOfLowerCard{
+    background-image: url("/assets/reviewer2.png");
+}
+
+/* Styling ends here of lower review card */
+
+
+.features{
+    margin-left:8px;
+    width:50%;
+    padding-top: 8%;
+    padding-bottom: 10%;
+    flex-direction: column;
+    justify-content: space-between;
+    gap:0.6rem;
+    flex-grow: 1;
+}
+
+.features .learnMore{
+    width: 167px;
+    text-align: center;
+}
+
+.features h1{
+    font-family: var(--raleway);
+    color: var(--blueBlack);
+    font-weight: 900;
+    font-size: 3.5rem;
+}
+
+.features p{
+    font-family: var(--poppins);
+    color: var(--blueBlack);
+    line-height:2;
+    font-size: 1.08rem;
+}
+
+.features p span{
+    display: block;
+}
+
+/* end of second page */
+
+
+/*Third page's styling starts here*/
+
+section.thirdPage{
+    background: var(--linear);
+    font-family: var(--raleway);
+    padding-top: 3rem;
+    padding-bottom: 5rem;
+    position: relative;
+}
+
+.thirdPage h2:first-child{
+    color: var(--white);
+    text-align: center;
+    font-family: var(--raleway);
+    font-size: 4rem;
+    font-weight: 900;
+}
+
+.cardsWrapper{
+    display: flex;
+    justify-content: center;
+    gap:6rem;
+    flex-wrap: wrap;
+    padding-top: 4rem;
+    padding-bottom: 1.5rem;
+}
+
+.commonCoursesProperties{
+background-color: var(--white);
+width: 526px;
+height: 418px;
+border-radius: 5%;
+display: inline-block;
+font-family: var(--raleway);
+position: relative;
+}
+
+
+.card1 .toyImg{
+position: absolute;
+margin: -1%;
+transform: translateX(3%);
+}
+
+.commonCoursesProperties h3{
+    position: absolute;
+    font-size: 2rem;
+    font-weight: 900;
+    top: 70%;
+    left:6%;
+}
+
+.commonCoursesProperties .timeCount{
+    position: absolute;
+    bottom: 16%;
+}
+
+.card1 .timeCount{
+    right:10%;
+}
+
+.timeCount span{
+    font-size: 0.8rem;
+    font-weight: 900;
+    padding-left: 0.2rem;
+}
+
+.timeCount .watchIcon{
+transform: scale(0.8) translateY(-10%);
+}
+
+.rectangleIconForCard1{
+    position: absolute;
+    bottom: 0%;
+    left: 5%;
+}
+
+
+.card2 .videoGame{
+    display: block;
+    margin: -1% auto 0 auto;
+}
+
+.card2 .timeCount{
+    right:5%;
+}
+
+.rectangleIconForCard2{
+    display: block;
+    position: absolute;
+    bottom: 0%;
+    left:50%;
+    transform: translateX(-50%);
+
+}
+
+button.allCourses{
+    width: 168px;
+    height: 59px;
+    text-align: center;
+    position: absolute;
+    bottom:2.5rem;
+    right:3rem;
+}
+
+/*Third page's styling ends here*/
+
+/*styling for section.promotion starts here*/
+
+
+.promotion{
+    text-align: center;
+    padding:5rem 1rem 5rem 1rem;
+}
+
+.promotion h2{
+    font-family: var(--raleway);
+    font-size: 3rem;
+    font-weight: 900;
+}
+
+.promotion p{
+  font-family: var(--poppins);
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-top: 25px;
+  margin-bottom: 40px;
+}
+
+.appLinkButtons{
+justify-content: center;
+gap:4rem;
+flex-wrap: wrap;
+}
+
+.appLinkButtons a{
+    text-decoration: none;
+    width: 310px;
+    height: 100px;
+    background-color:var(--black) ;
+    align-items: center;
+    font-family: var(--poppins);
+    color: var(--white);
+    font-size: 1.5rem;
+}
+
+.appLinkButtons a img{
+    padding-left: 2rem;
+    padding-right: 1rem;
+}
+
+/*styling for section.promotion ends here*/
+
+/*styling for footer starts here*/
+
+footer{
+    font-family: var(--poppins);
+    background-color: var(--black);
+    color: var(--white);
+    position: relative;
+    padding-bottom: 60px;
+    padding-top: 40px;
+    gap:1rem;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+
+.commonFooterLinksProperties{
+    color: var(--orange);
+}
+
+.commonFooterLinksProperties > ul{
+    color: var(--white);
+    list-style-type: none;
+    margin-top: 20px;
+    padding-left: 1rem;
+    display: flex;
+    gap:1rem;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.commonFooterLinksProperties ul li a{
+    text-decoration: none;
+    color: var(--white);
+}
+
+.quickLinks{
+    width: 179px;
+    height: 205px;
+}
+
+.course{
+    width: 112px;
+    height: 164px;
+}
+
+.contactUs{
+    width: 545px;
+    height: 187px;
+}
+
+.commonFooterLinksProperties ul li form{
+position: relative;
+width: 521px;
+max-width: 100%;
+height: 39px;
+border-radius: 5px;
+}
+
+.commonFooterLinksProperties ul li form input{
+width: inherit;
+height: inherit;
+background-color: var(--white);
+color:var(--black);
+padding-right: 139.5px;
+position: absolute;
+top:0;
+left:0;
+font-family: var(--poppins);
+padding-left: 20px;
+border: inherit;
+border-radius: inherit;
+}
+
+
+.emailSubscribe{
+border:inherit;
+border-radius: inherit;
+position: absolute;
+right: 4.5px;
+top:4.5px;
+background-color: var(--blueBlack);
+color:var(--white);
+height: 30px;
+width: 135px;
+
+}
+
+
+.developerInfo{
+    position: absolute;
+    bottom:25px;
+    left:100px;
+}
+
+/*styling for footer ends here*/

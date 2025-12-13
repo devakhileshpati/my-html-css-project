@@ -266,8 +266,11 @@ main{
     position: absolute;
     bottom: 15px;
     right:30px;
-    background-image: url("/assets/reviewer1.png");
 }
+
+ .reviewerImageOfUpperCard{
+     background-image: url("assets/reviewer1.png");
+ }
 
 /* Remaining Styles of upper review card start here*/
 .upperCard{
@@ -295,7 +298,7 @@ main{
 
 
 .reviewerImageOfLowerCard{
-    background-image: url("/assets/reviewer2.png");
+    background-image: url("assets/reviewer2.png");
 }
 
 /* Styling ends here of lower review card */
